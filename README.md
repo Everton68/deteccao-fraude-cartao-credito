@@ -66,5 +66,5 @@ Foram treinados e comparados três algoritmos com foco na classe **Fraude (`1`)*
 
 1. Clone o repositório e acesse a pasta do projeto:
    ```bash
-   git clone [https://github.com/SEU-USUARIO/deteccao-fraude-cartao-credito.git](https://github.com/SEU-USUARIO/deteccao-fraude-cartao-credito.git)
+   git clone [https://github.com/SEU-USUARIO/deteccao-fraude-cartao-credito.git](https://github.com/Everton68/deteccao-fraude-cartao-credito.git)
    cd deteccao-fraude-cartao-credito
